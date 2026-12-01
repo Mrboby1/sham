@@ -296,3 +296,7 @@ Live app: https://mrboby1.github.io/sham/piano/
     comes from gold's bull run (+53%), not the signal. The "since 2003" test is mostly a test of gold going 350→3,600)*
 71. **Where to learn a mentalist name-guessing trick** (Sham, 2026-12-01). *(done: center tear (Corinda's 13 Steps,
     YouTube), WikiTest / Inject apps, Penguin Magic; free binary name-cards method. Follow-up: the effect they mean (write on a card, they say the name, card shows it) = swami / nail writer or Boon writer. Then: written BEFORE they named it = psychological force + outs, multi-out card, card switch, or pre-show info)*
+72. **Quote for a pink 5-storey building: 5 circled balcony-edge defects + white "after" mockup** (Sham, 2026-12-01,
+    2 photos, no text). *(done: read as "fix the spots and repaint the front white". A) spot repairs only ~₪4,000 + VAT;
+    B) repairs + repaint front facade ~250 m² white, rope access ~₪19,000 + VAT (range ₪15-24k). 7 steps; asked: front only
+    or all sides, close-ups of the spots, roof access. Offered a Hebrew client version)*
