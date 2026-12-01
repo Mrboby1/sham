@@ -295,4 +295,4 @@ Live app: https://mrboby1.github.io/sham/piano/
     +0.27R avg, +24% at 1% risk, max DD 10.5%. But random long entries with the same stop/target averaged +0.36R: the profit
     comes from gold's bull run (+53%), not the signal. The "since 2003" test is mostly a test of gold going 350→3,600)*
 71. **Where to learn a mentalist name-guessing trick** (Sham, 2026-12-01). *(done: center tear (Corinda's 13 Steps,
-    YouTube), WikiTest / Inject apps, Penguin Magic; free binary name-cards method)*
+    YouTube), WikiTest / Inject apps, Penguin Magic; free binary name-cards method. Follow-up: the effect they mean (write on a card, they say the name, card shows it) = swami / nail writer or Boon writer)*
