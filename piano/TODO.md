@@ -299,4 +299,4 @@ Live app: https://mrboby1.github.io/sham/piano/
 72. **Quote for a pink 5-storey building: 5 circled balcony-edge defects + white "after" mockup** (Sham, 2026-12-01,
     2 photos, no text). *(done: read as "fix the spots and repaint the front white". A) spot repairs only ~₪4,000 + VAT;
     B) repairs + repaint front facade ~250 m² white, rope access ~₪19,000 + VAT (range ₪15-24k). 7 steps; asked: front only
-    or all sides, close-ups of the spots, roof access. Offered a Hebrew client version)*
+    or all sides, close-ups of the spots, roof access. Offered a Hebrew client version. Follow-up: with a boom lift (במת הרמה) ~₪29,500 + VAT (₪25-34k): lift ~₪12k for 7 days incl. transport)*
