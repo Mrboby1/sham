@@ -336,3 +336,6 @@ Live app: https://mrboby1.github.io/sham/piano/
     marathon (Comedy Bar), 21:30 Reshef Levi (Beit Tzioni Amerika); 21:00 Erez Birnbaum (Stand Up Factory), Udi Kagan
     (Beit HaChayal) already started. English: Shabbos Night Live Sat 5 Dec, Comedy Bar English open mic Sun 21:30. Follow-up: marathon ₪95, Daniel Frisch 1, ~1.5-2h (estimate), late entry
     usually between sets; repeats Thu 10 Dec)*
+82. **Find a crypto funded-trader account (prop firm)** (Sham, 2026-12-03). *(done: HyroTrader (Bybit prices, 80-90%),
+    Breakout (Kraken/Payward-owned), Crypto Fund Trader (since 2022); explained challenge model, fail rates, simulated
+    payouts, drawdown limits vs their current sizing; suggested smallest challenge at Breakout/HyroTrader)*
