@@ -312,3 +312,7 @@ Live app: https://mrboby1.github.io/sham/piano/
     Bitcoin Magazine: NSA post-quantum warning, Fed hike bets, ~$6.2B Nov ETF outflows, whale selling + long liquidations.
     "What's the move?": no chasing shorts, no leverage, DCA in 3-4 weekly parts through next week's Fed if long-term bullish,
     short/puts only on a failed bounce to ~$57-60k; plan for their 8.4 SOL (~$537 at $64) at -20%. Then "if P=NP we're all fucked": explained P=NP vs quantum/Shor, timeline, BTC can upgrade, exposed old addresses)*
+76. **BTC limit-buy entry range + MetaMask perps → USDC** (Sham, 2026-12-03). *(done: BTC $51.4k. Supports $49-50k (Aug 2024
+    low), weak $45k, $42-44k (early-2024 base); resistances $54-55k, $57-58k, $60-62k. Example ladder 40% $50k / 30% $46k /
+    30% $42.5k, reassess on a daily close < $42k. Perps: close positions → Perps → balance → Withdraw, $1 fee, arrives as
+    USDC on Arbitrum; needs ~$1 ETH on Arbitrum for gas)*
