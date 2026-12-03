@@ -307,4 +307,4 @@ Live app: https://mrboby1.github.io/sham/piano/
 74. **Is the Unfoun phone (theunfoun.com) real + competitors** (Sham, 2026-12-03). *(done: domain registered 2026-10-23
     but claims 7,200+ customers, no independent reviews, fake countdown = dropshipping store; phone looks like a rebadged
     Qin F22 Pro. Advised card/PayPal if buying; alternatives: Qin F22 Pro on AliExpress, Mudita Kompakt, Light Phone III,
-    Nokia 2780 Flip)*
+    Nokia 2780 Flip. Follow-up: needs MetaMask/WhatsApp/Waze → Qin F22 Pro global (Play Store) or Minimal Phone; not Mudita, Light, Nokia; free option Olauncher)*
