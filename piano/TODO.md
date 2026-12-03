@@ -320,3 +320,6 @@ Live app: https://mrboby1.github.io/sham/piano/
     advisory after private AI-company disclosures; joint Big Tech statement urging NIST PQC adoption; BTC -11%; Coinbase's
     Lindell skeptical; Quantum X Labs hype PR. Background: Anthropic 30 Nov theoretical quantum attack on ML-KEM/ML-DSA,
     "galactic" inefficiency, not RSA. Follow-up "who is NSA": explained role, SHA-256, Dual_EC caveat)*
+78. **Why is the Discord bot off + what is a quantum computer** (Sham, 2026-12-03). *(Discord: voice bridge only loads
+    with start-sham-trader.ps1 -Voice; the 00:55 restart ran without it. Gabi asked whether to make -Voice default (pending).
+    Quantum: plain-language explainer sent)*
