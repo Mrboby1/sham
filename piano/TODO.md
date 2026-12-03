@@ -330,4 +330,5 @@ Live app: https://mrboby1.github.io/sham/piano/
     buys $50k/$46k/$42.5k, watch daily close > $58k vs < $50k, Fed + NSA headlines), no new leverage)*
 80. **Find the Anthropic quantum/cryptography paper** (Sham, 2026-12-03). *(done: github.com/anthropics/formal-math
     lattices/papers, 4 PDFs from 30 Nov; main = 01 "Galactic quasi-polynomial quantum algorithms for integral and module
-    lattices"; rebuttal arXiv 2612.02416; Tenable FAQ)*
+    lattices"; rebuttal arXiv 2612.02416; Tenable FAQ. Follow-up "new decryption algo?": no, theoretical quantum algorithm,
+    galactic constants, no usable tool)*
