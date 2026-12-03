@@ -311,4 +311,4 @@ Live app: https://mrboby1.github.io/sham/piano/
 75. **Why is BTC down** (Sham, 2026-12-03). *(done: $52.8k, -11.8% 24h, lowest since Aug 2024. Causes per CNBC/FXStreet/
     Bitcoin Magazine: NSA post-quantum warning, Fed hike bets, ~$6.2B Nov ETF outflows, whale selling + long liquidations.
     "What's the move?": no chasing shorts, no leverage, DCA in 3-4 weekly parts through next week's Fed if long-term bullish,
-    short/puts only on a failed bounce to ~$57-60k; plan for their 8.4 SOL (~$537 at $64) at -20%)*
+    short/puts only on a failed bounce to ~$57-60k; plan for their 8.4 SOL (~$537 at $64) at -20%. Then "if P=NP we're all fucked": explained P=NP vs quantum/Shor, timeline, BTC can upgrade, exposed old addresses)*
