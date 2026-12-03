@@ -316,3 +316,7 @@ Live app: https://mrboby1.github.io/sham/piano/
     low), weak $45k, $42-44k (early-2024 base); resistances $54-55k, $57-58k, $60-62k. Example ladder 40% $50k / 30% $46k /
     30% $42.5k, reassess on a daily close < $42k. Perps: close positions → Perps → balance → Withdraw, $1 fee, arrives as
     USDC on Arbitrum; needs ~$1 ETH on Arbitrum for gas)*
+77. **Last 16h in tech/AI re cryptography** (Sham, 2026-12-03). *(done: NSA "Immediate Actions to Push Toward Post-Quantum"
+    advisory after private AI-company disclosures; joint Big Tech statement urging NIST PQC adoption; BTC -11%; Coinbase's
+    Lindell skeptical; Quantum X Labs hype PR. Background: Anthropic 30 Nov theoretical quantum attack on ML-KEM/ML-DSA,
+    "galactic" inefficiency, not RSA)*
