@@ -323,3 +323,6 @@ Live app: https://mrboby1.github.io/sham/piano/
 78. **Why is the Discord bot off + what is a quantum computer** (Sham, 2026-12-03). *(Discord: voice bridge only loads
     with start-sham-trader.ps1 -Voice; the 00:55 restart ran without it. Gabi asked whether to make -Voice default (pending).
     Quantum: plain-language explainer sent)*
+79. **BTC 4x long position screenshot** (Sham, 2026-12-03, MetaMask perps). *(long 0.0494 BTC @ $52,988, margin $710,
+    liq $40,323, +$60 at $54,258. Advised auto-close: SL $49,300 (~-$180), TP $57.5k (~+$220) or split $57.5k/$60k
+    (~+$290); move SL to entry once > $56k; Fed next week)*
