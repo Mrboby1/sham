@@ -334,4 +334,5 @@ Live app: https://mrboby1.github.io/sham/piano/
     galactic constants, no usable tool. Then "what is a lattice": plain explainer; public/private key via LWE toy example mod 97 (s=3))*
 81. **Comedy venue tonight in Tel Aviv** (Sham, 2026-12-03, asked 21:14 local). *(done via Tickchak: 21:30 "Osim Tzchok"
     marathon (Comedy Bar), 21:30 Reshef Levi (Beit Tzioni Amerika); 21:00 Erez Birnbaum (Stand Up Factory), Udi Kagan
-    (Beit HaChayal) already started. English: Shabbos Night Live Sat 5 Dec, Comedy Bar English open mic Sun 21:30)*
+    (Beit HaChayal) already started. English: Shabbos Night Live Sat 5 Dec, Comedy Bar English open mic Sun 21:30. Follow-up: marathon ₪95, Daniel Frisch 1, ~1.5-2h (estimate), late entry
+    usually between sets; repeats Thu 10 Dec)*
