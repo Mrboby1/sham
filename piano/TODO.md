@@ -300,3 +300,7 @@ Live app: https://mrboby1.github.io/sham/piano/
     2 photos, no text). *(done: read as "fix the spots and repaint the front white". A) spot repairs only ~₪4,000 + VAT;
     B) repairs + repaint front facade ~250 m² white, rope access ~₪19,000 + VAT (range ₪15-24k). 7 steps; asked: front only
     or all sides, close-ups of the spots, roof access. Offered a Hebrew client version. Follow-up: with a boom lift (במת הרמה) ~₪29,500 + VAT (₪25-34k): lift ~₪12k for 7 days incl. transport. Then sent a ready-to-send Hebrew client quote at Sham's price ₪63,000 + VAT (30/40/30 payments, 2y warranty, 30-day validity))*
+73. **Why haven't bridged funds arrived (BNB tx 0xfd3b…057f, "wormhole")** (Sham, 2026-12-03). *(checked: not Wormhole,
+    MetaMask mobile bridge via Bridgers, 1.07 BNB → ~8.397 SOL to FjKkm7…xjnD8, sent 10:20 UTC. At 10:30 Bridgers status
+    "wait_exchange_push" (deposit received, payout pending, ETA 10 min). Order 2chhy0hr_qgr9_cima_91ry_wb9p8mc14p9l. Told: wait
+    up to 1h, then MetaMask/Bridgers support)*
