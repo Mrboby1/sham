@@ -328,3 +328,6 @@ Live app: https://mrboby1.github.io/sham/piano/
     (~+$290); move SL to entry once > $56k; Fed next week. Follow-up: $100 hedge short liq at $57k = ~16x, but Hyperliquid
     nets per coin per account (would just shrink the long); hedge only via 2nd account or ETH short at <=5x; recommended stop instead. "What else is the play": manage existing exposure (stop $49.3k, half TP $57-58k, spot limit
     buys $50k/$46k/$42.5k, watch daily close > $58k vs < $50k, Fed + NSA headlines), no new leverage)*
+80. **Find the Anthropic quantum/cryptography paper** (Sham, 2026-12-03). *(done: github.com/anthropics/formal-math
+    lattices/papers, 4 PDFs from 30 Nov; main = 01 "Galactic quasi-polynomial quantum algorithms for integral and module
+    lattices"; rebuttal arXiv 2612.02416; Tenable FAQ)*
