@@ -304,3 +304,7 @@ Live app: https://mrboby1.github.io/sham/piano/
     MetaMask mobile bridge via Bridgers, 1.07 BNB → ~8.397 SOL to FjKkm7…xjnD8, sent 10:20 UTC. At 10:30 Bridgers status
     "wait_exchange_push" (deposit received, payout pending, ETA 10 min). Order 2chhy0hr_qgr9_cima_91ry_wb9p8mc14p9l. Told: wait
     up to 1h, then MetaMask/Bridgers support)*
+74. **Is the Unfoun phone (theunfoun.com) real + competitors** (Sham, 2026-12-03). *(done: domain registered 2026-10-23
+    but claims 7,200+ customers, no independent reviews, fake countdown = dropshipping store; phone looks like a rebadged
+    Qin F22 Pro. Advised card/PayPal if buying; alternatives: Qin F22 Pro on AliExpress, Mudita Kompakt, Light Phone III,
+    Nokia 2780 Flip)*
