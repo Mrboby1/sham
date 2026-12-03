@@ -319,4 +319,4 @@ Live app: https://mrboby1.github.io/sham/piano/
 77. **Last 16h in tech/AI re cryptography** (Sham, 2026-12-03). *(done: NSA "Immediate Actions to Push Toward Post-Quantum"
     advisory after private AI-company disclosures; joint Big Tech statement urging NIST PQC adoption; BTC -11%; Coinbase's
     Lindell skeptical; Quantum X Labs hype PR. Background: Anthropic 30 Nov theoretical quantum attack on ML-KEM/ML-DSA,
-    "galactic" inefficiency, not RSA)*
+    "galactic" inefficiency, not RSA. Follow-up "who is NSA": explained role, SHA-256, Dual_EC caveat)*
