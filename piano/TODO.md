@@ -339,3 +339,4 @@ Live app: https://mrboby1.github.io/sham/piano/
 82. **Find a crypto funded-trader account (prop firm)** (Sham, 2026-12-03). *(done: HyroTrader (Bybit prices, 80-90%),
     Breakout (Kraken/Payward-owned), Crypto Fund Trader (since 2022); explained challenge model, fail rates, simulated
     payouts, drawdown limits vs their current sizing; suggested smallest challenge at Breakout/HyroTrader)*
+83. **Sham (Dec 4, 13:43 UTC):** "How do I know what time it is". Answered: 15:43 Israel / 08:43 NY / 13:43 UTC, check the phone clock; US stocks open 16:30 and close 23:00 Israel time, crypto 24/7. Asked whether they meant a market session or timezone.
